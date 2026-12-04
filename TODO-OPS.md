@@ -9,6 +9,8 @@
   手元に無ければ: `delete from public.measurements;` → `supabase/seed.local.sql` の中身 → `insert into public.score_bounds (season, min_score, max_score) values ('2026-12', 1.0, 80.0) on conflict do nothing;` → README (f) の update。
   ★ base.json はもう 2026-12 なので、open までの間 みんなのデータの 2026-11 は「中央値比」だけ (ふるり値 = ユニオン基準は 2026-11 の base に紐づくため出ない)
 - レイド後、本家に月次JSON `data/2026-12.json` が入ったら (g) `node scripts/union-base.mjs` → `--apply` → run-tests → push でふるり値が出る
+- 顔アイコン (12/04): ふるりの BlaBlaLINK 一覧 (ブックマークレット) の立ち絵から 7 体を作成 (`/usr/bin/python3 scripts/import-blabla-portraits.py list.json --apply` → build-characters)。
+  新キャラ 4 体 + サクラ：ブルーム・イン・サマー / マキマ / パワー。**画像なしはシフティーとシュエンの 2 体だけ** (一覧に立ち絵が無い)。★ python3 は `/usr/bin/python3` (Pillow が入っているのはこれだけ)
 - 残り (急がない): 英語名の無いキャラ 11 体 (`data/name-en.json`)・presets の集計で characters.json に無いアイコン ID 参照 106 件 (本家 DB の登録漏れの可能性・前からある)
 
 ## ⏸ 第46回 (2026-11) を閉じた — **2026-11-08 between** (display_season=2026-11・送信停止を REST で確認 = submit が「submissions are closed」)

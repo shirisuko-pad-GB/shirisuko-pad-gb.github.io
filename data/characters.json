@@ -334,7 +334,8 @@
    "name": "キリ：ブラインドルドルフ",
    "burst": "B3",
    "burstAlt": null,
-   "element": "WIND"
+   "element": "WIND",
+   "hasImg": true
   },
   "6830e1b8e794ac468093d5396b540556.webp": {
    "name": "ギルティ",
@@ -476,7 +477,8 @@
    "burst": "B3",
    "burstAlt": null,
    "element": "WIND",
-   "en": "Sakura - Bloom in Summer"
+   "en": "Sakura - Bloom in Summer",
+   "hasImg": true
   },
   "80c7a6f3ddc8e6659d819b5983805267.webp": {
    "name": "サン",
@@ -581,7 +583,8 @@
    "name": "スカイ",
    "burst": "B1",
    "burstAlt": null,
-   "element": "IRON"
+   "element": "IRON",
+   "hasImg": true
   },
   "c5bb437c654e1ffa560bfba7b1e3fe6f.webp": {
    "name": "スノーホワイト",
@@ -924,7 +927,8 @@
    "burst": "B3",
    "burstAlt": null,
    "element": "FIRE",
-   "en": "Power"
+   "en": "Power",
+   "hasImg": true
   },
   "7c3cde1d8d72fd04c0dcdbeded488cd6.webp": {
    "name": "ビスケット",
@@ -1025,7 +1029,8 @@
    "name": "ブレッディ：サンタシュトーレン",
    "burst": "B2",
    "burstAlt": null,
-   "element": "WIND"
+   "element": "WIND",
+   "hasImg": true
   },
   "1624c5cb118cd1803d12e0e895529979.webp": {
    "name": "フローラ",
@@ -1144,7 +1149,8 @@
    "burst": "B2",
    "burstAlt": null,
    "element": "WATER",
-   "en": "Makima"
+   "en": "Makima",
+   "hasImg": true
   },
   "97a6f2563228cf8ad68238ca9efe6a0f.webp": {
    "name": "マクスウェル",
@@ -1636,7 +1642,8 @@
    "name": "紅蓮：神殺",
    "burst": "B3",
    "burstAlt": null,
-   "element": "FIRE"
+   "element": "FIRE",
+   "hasImg": true
   },
   "dbaf927775773f21d0629d4552fbe7a8.webp": {
    "name": "綾波レイ",
