@@ -330,6 +330,12 @@
    "en": "Quiry",
    "hasImg": true
   },
+  "445293d45f04e787c013155d0113c43e.webp": {
+   "name": "キリ：ブラインドルドルフ",
+   "burst": "B3",
+   "burstAlt": null,
+   "element": "WIND"
+  },
   "6830e1b8e794ac468093d5396b540556.webp": {
    "name": "ギルティ",
    "burst": "B2",
@@ -570,6 +576,12 @@
    "element": "IRON",
    "en": "Cinderella - Crystal Wave",
    "hasImg": true
+  },
+  "ddb8745524915d5dce7de21bed559060.webp": {
+   "name": "スカイ",
+   "burst": "B1",
+   "burstAlt": null,
+   "element": "IRON"
   },
   "c5bb437c654e1ffa560bfba7b1e3fe6f.webp": {
    "name": "スノーホワイト",
@@ -1009,6 +1021,12 @@
    "en": "Bready",
    "hasImg": true
   },
+  "839f19ea8bf7516db82e671e76b784a8.webp": {
+   "name": "ブレッディ：サンタシュトーレン",
+   "burst": "B2",
+   "burstAlt": null,
+   "element": "WIND"
+  },
   "1624c5cb118cd1803d12e0e895529979.webp": {
    "name": "フローラ",
    "burst": "B2",
@@ -1399,6 +1417,13 @@
    "en": "Rapunzel",
    "hasImg": true
   },
+  "37d0a7076a943c6dd4d269ace7ed9a2f.webp": {
+   "name": "ラプンツェル：サンクチュアリ",
+   "burst": "B2",
+   "burstAlt": null,
+   "element": "FIRE",
+   "hasImg": true
+  },
   "96d47ce117692b9b1cc62bd9fea274e4.webp": {
    "name": "ラプンツェル：ピュアグレイス",
    "burst": "B1",
@@ -1606,6 +1631,12 @@
    "element": "WIND",
    "en": "Scarlet - Black Shadow",
    "hasImg": true
+  },
+  "30f31778c89ffd6bf75f468a2a457315.webp": {
+   "name": "紅蓮：神殺",
+   "burst": "B3",
+   "burstAlt": null,
+   "element": "FIRE"
   },
   "dbaf927775773f21d0629d4552fbe7a8.webp": {
    "name": "綾波レイ",

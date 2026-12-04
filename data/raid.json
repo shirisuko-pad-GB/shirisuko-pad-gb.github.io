@@ -4,19 +4,19 @@
     "season: base.json の version と一致させること。order: 属性パネルの表示順 (ボスの並び)。",
     "bosses: PT属性 → そのPTで殴る相手ボスの名前。"
   ],
-  "season": "2026-11",
+  "season": "2026-12",
   "order": [
-    "IRON",
     "ELECTRIC",
-    "FIRE",
+    "WATER",
+    "IRON",
     "WIND",
-    "WATER"
+    "FIRE"
   ],
   "bosses": {
-    "IRON": "オベリスク",
-    "ELECTRIC": "クリスタルアーマー",
-    "FIRE": "アルトアイゼン",
-    "WIND": "リビルドビッグアームズ",
-    "WATER": "ブラックスミス"
+    "ELECTRIC": "シニスター",
+    "WATER": "ヘビーメタル",
+    "IRON": "マザーホエール",
+    "WIND": "リビルドスプーキー",
+    "FIRE": "モダニア"
   }
 }

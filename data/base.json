@@ -1,55 +1,29 @@
 {
-  "version": "2026-11",
+  "version": "2026-12",
   "description": "スコアの単位 (scripts/new-season.mjs の生成物)。score = SLv 600 換算のダメージ (B)。基準者は置かない。union = ユニオン基準 (ユニオンの真ん中のメンバー・同じ単位) — レイド後に scripts/union-base.mjs が書く。無いうちは null",
   "unit": "slv-b",
   "baseSlv": 600,
   "bases": {
-    "IRON": {
-      "bossCode": "Z.E.U.S.",
-      "damage": 1000000000
-    },
     "ELECTRIC": {
       "bossCode": "P.S.I.D.",
       "damage": 1000000000
     },
-    "FIRE": {
-      "bossCode": "A.N.M.I.",
+    "WATER": {
+      "bossCode": "H.S.T.A.",
+      "damage": 1000000000
+    },
+    "IRON": {
+      "bossCode": "Z.E.U.S.",
       "damage": 1000000000
     },
     "WIND": {
       "bossCode": "D.M.T.R.",
       "damage": 1000000000
     },
-    "WATER": {
-      "bossCode": "H.S.T.A.",
+    "FIRE": {
+      "bossCode": "A.N.M.I.",
       "damage": 1000000000
     }
   },
-  "union": {
-    "source": "しりすこPAD data/2026-11.json (締め凸を除く各メンバーのベスト凸の中央値)",
-    "builtAt": "2026-11-01",
-    "minMembers": 5,
-    "attrs": {
-      "IRON": {
-        "ref": 24.6018,
-        "n": 10
-      },
-      "ELECTRIC": {
-        "ref": 17.6096,
-        "n": 6
-      },
-      "FIRE": {
-        "ref": 23.0603,
-        "n": 14
-      },
-      "WIND": {
-        "ref": 20.2785,
-        "n": 12
-      },
-      "WATER": {
-        "ref": 20.1898,
-        "n": 11
-      }
-    }
-  }
+  "union": null
 }

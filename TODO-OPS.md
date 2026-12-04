@@ -1,5 +1,16 @@
 # 運用TODO (完了したら該当行を消す / 全部済んだらこのファイルごと削除)
 
+## 🔁 第47回 (2026-12) への切替 — **2026-12-04 に手元の準備は済み・DB はレイド後に 1 本の SQL で** (本家の第47回: ハード日 2026-12-05・シーズン id 42)
+
+- 済 (push 済み): `node scripts/build-characters.mjs ../しりすこPAD` (205 → 210 体・画像 201) → `node scripts/new-season.mjs` (raid.json / base.json = 2026-12・SLv 600 換算 B・union null / boss-catalog / presets / roster / seed.local.sql) → run-tests 72
+- ボス: B1 シニスター (電撃PT) / B2 ヘビーメタル (水冷PT) / B3 マザーホエール (鉄甲PT) / B4 リビルドスプーキー (風圧PT) / B5 モダニア (灼熱PT)
+- 属性表に 4 体を足した (本家の登録元 = game8 のページで確認・バーストも本家と一致): 紅蓮：神殺 = 灼熱 / キリ：ブラインドルドルフ = 風圧 / ブレッディ：サンタシュトーレン = 風圧 / スカイ = 鉄甲
+- **ふるりの作業 (レイド後・12/5 の夜か 12/6 の朝)**: `gb-switch-2026-12.sql` (ふるりに渡したファイル = delete measurements → seed → score_bounds 1.0〜80.0 → open → 確認) を SQL Editor で丸ごと実行。
+  手元に無ければ: `delete from public.measurements;` → `supabase/seed.local.sql` の中身 → `insert into public.score_bounds (season, min_score, max_score) values ('2026-12', 1.0, 80.0) on conflict do nothing;` → README (f) の update。
+  ★ base.json はもう 2026-12 なので、open までの間 みんなのデータの 2026-11 は「中央値比」だけ (ふるり値 = ユニオン基準は 2026-11 の base に紐づくため出ない)
+- レイド後、本家に月次JSON `data/2026-12.json` が入ったら (g) `node scripts/union-base.mjs` → `--apply` → run-tests → push でふるり値が出る
+- 残り (急がない): 英語名の無いキャラ 11 体 (`data/name-en.json`)・presets の集計で characters.json に無いアイコン ID 参照 106 件 (本家 DB の登録漏れの可能性・前からある)
+
 ## ⏸ 第46回 (2026-11) を閉じた — **2026-11-08 between** (display_season=2026-11・送信停止を REST で確認 = submit が「submissions are closed」)
 
 - 締めの数字 (閉じる SQL の最後の select): 利用者 1,072 人・平均 SLv 740・提出 4,840 件。
